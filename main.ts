@@ -1,5 +1,6 @@
-import { mkdirSync as vaultMk, writeFileSync as vaultWr } from "node:fs";
-const vaultOut = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const vaultLine = "By December 2027, a sovereign wealth fund will own more Bitcoin than gold — and describe the gold as its speculative position.";
-vaultMk(vaultOut, { recursive: true });
-vaultWr(`${vaultOut}/entry.txt`, vaultLine + "\n", "utf8");
+import { mkdirSync as mkLine, writeFileSync as wrLine } from "node:fs";
+const outLine = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const entryLine =
+  "In March 2027 I pawn my wedding ring for 0.02 BTC; by December the pawn ticket is worth more than the ring, the marriage, and the shop.";
+mkLine(outLine, { recursive: true });
+wrLine(`${outLine}/entry.txt`, `${entryLine}\n`);
